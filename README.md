@@ -12,7 +12,7 @@ Projeto de testes automatizados de API REST utilizando Java, RestAssured e JUnit
 - **JUnit 5.10.1** - Framework de testes unitários
 - **Hamcrest** - Biblioteca de matchers para assertions
 
-## 📁 Estrutura do Projeto
+## Estrutura do Projeto
 ```
 projeto-testes-api/
 │
